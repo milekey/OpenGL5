@@ -23,11 +23,15 @@ private val TAG = Renderer::class.simpleName
  */
 class Renderer(context: Context) : GLSurfaceView.Renderer {
 
-    private val bitmap1: Bitmap = loadBitmap(context, R.drawable.pale_14_14552_6451)!!
+    private val bitmap1: Bitmap = loadBitmap(
+        context, R.drawable.pale_14_14552_6451
+    )!!
     private lateinit var texture1: Texture
     private lateinit var tile1: Tile
 
-    private val bitmap2: Bitmap = loadBitmap(context, R.drawable.pale_14_14553_6451)!!
+    private val bitmap2: Bitmap = loadBitmap(
+        context, R.drawable.pale_14_14553_6451
+    )!!
     private lateinit var texture2: Texture
     private lateinit var tile2: Tile
 
