@@ -23,11 +23,11 @@ private val TAG = Renderer::class.simpleName
  */
 class Renderer(context: Context) : GLSurfaceView.Renderer {
 
-    private val bitmap1: Bitmap? = loadBitmap(context, R.drawable.pale_14_14552_6451)
+    private val bitmap1: Bitmap = loadBitmap(context, R.drawable.pale_14_14552_6451)!!
     private lateinit var texture1: Texture
     private lateinit var tile1: Tile
 
-    private val bitmap2: Bitmap? = loadBitmap(context, R.drawable.pale_14_14553_6451)
+    private val bitmap2: Bitmap = loadBitmap(context, R.drawable.pale_14_14553_6451)!!
     private lateinit var texture2: Texture
     private lateinit var tile2: Tile
 
@@ -43,9 +43,9 @@ class Renderer(context: Context) : GLSurfaceView.Renderer {
 
         shaderProgram = ShaderProgram()
 
-        texture1 = Texture(bitmap1!!)
+        texture1 = Texture(bitmap1)
         bitmap1.recycle()
-        texture2 = Texture(bitmap2!!)
+        texture2 = Texture(bitmap2)
         bitmap2.recycle()
     }
 
